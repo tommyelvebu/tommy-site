@@ -1,0 +1,158 @@
+{
+  "_note": "Home: kitchen + living room (photos, about-me scroll, Favorites bookshelf, chess board, max cape stand) and 'Our corner' - the engagement corner with the love trophy on a pedestal under a big gold-framed photo (drop media/personal/engagement.jpg in to replace the placeholder). Map legend + all prop fields: game/README.md",
+  "title": "Home",
+  "subtitle": "Make yourself at home",
+  "theme": "home",
+  "zones": [
+    {
+      "name": "Kitchen",
+      "x": 1,
+      "w": 11,
+      "theme": "kitchen"
+    },
+    {
+      "name": "Living room",
+      "x": 12,
+      "w": 19
+    },
+    {
+      "name": "Our corner",
+      "x": 31,
+      "w": 12,
+      "theme": "romance"
+    }
+  ],
+  "map": [
+    "############################################",
+    "#WWWWWWWWkWWWWWWWWWWWWWWWWWWWWWWllllWWWllll#",
+    "#WWwWWsWWWWWWWwWWWWWWWWWWWWwWWWWWWWWWWWWWWW#",
+    "#WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW#",
+    "#FUUOUUU..P..B......L.........P.P..V...V..P#",
+    "#..........................................#",
+    "#...............~CCCC~~............~~~~~...#",
+    "#..TTT......|...~~~~~~~...c........~~~~~...#",
+    "#..ccc......|...~~TT~~~........|...~~~~~...#",
+    "#...........|...~~~~~~~.L......|.Y......Y..#",
+    "#P..........|.................P|..........P#",
+    "###############DD###########################"
+  ],
+  "props": [
+    {
+      "type": "sign",
+      "x": 8,
+      "y": 4,
+      "name": "Fridge note",
+      "text": "Shopping list: chicken, rice, more chicken, Big One Pizza (for emergencies)."
+    },
+    {
+      "type": "photo",
+      "x": 3,
+      "y": 7,
+      "src": "",
+      "caption": "Sunday dinner (placeholder)",
+      "date": "2026"
+    },
+    {
+      "type": "scroll",
+      "x": 18,
+      "y": 8,
+      "title": "About me",
+      "subtitle": "Hello.",
+      "pages": [
+        "Hello. I work as a developer at Intility, creating apps, automating workflows and doing data analytics.",
+        "I created this website as a DevOps project and to have a place where I can post whatever I want :)",
+        "I enjoy creating apps and data analytics. This website is self-hosted on a Raspberry Pi running nginx and Docker."
+      ]
+    },
+    {
+      "type": "photo",
+      "x": 17,
+      "y": 1,
+      "w": 2,
+      "h": 2,
+      "src": "/img/lofoten_monk.jpeg",
+      "caption": "Big BOSS in Lofoten"
+    },
+    {
+      "type": "photo",
+      "x": 19,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "src": "",
+      "caption": "Family (placeholder)"
+    },
+    {
+      "type": "photo",
+      "x": 24,
+      "y": 1,
+      "w": 2,
+      "h": 2,
+      "src": "",
+      "caption": "Friends (placeholder)",
+      "frame": "white"
+    },
+    {
+      "type": "photo",
+      "x": 29,
+      "y": 1,
+      "w": 1,
+      "h": 2,
+      "src": "",
+      "caption": "Hiking (placeholder)",
+      "frame": "black"
+    },
+    {
+      "type": "bookshelf",
+      "x": 14,
+      "y": 4,
+      "name": "Favorites",
+      "text": "My favorite books: The Lord of the Rings, Logical Chess: Move by Move, and Why We Sleep. My favorite movie: Train Dreams. My favorite song: Moonlight Song by Blaze Foley."
+    },
+    {
+      "type": "cape",
+      "x": 22,
+      "y": 4,
+      "variant": "max",
+      "name": "Max cape",
+      "text": "Placeholder: my max cape - 99 in every skill on Old School RuneScape. Write when you got it, how long it took and which 99 hurt the most (Runecraft, surely).",
+      "facts": [
+        "Total level: 2277 (placeholder)",
+        "Last 99: ??? (placeholder)",
+        "Favorite skill: ??? (placeholder)"
+      ]
+    },
+    {
+      "type": "chessboard",
+      "x": 4,
+      "y": 7,
+      "name": "Chess board",
+      "text": "A game in progress. Think you can beat me? I'm sylteboks on chess.com - come and challenge me.",
+      "link": {
+        "href": "https://www.chess.com/member/sylteboks",
+        "label": "chess.com"
+      }
+    },
+    {
+      "type": "trophy",
+      "variant": "love",
+      "x": 37,
+      "y": 4,
+      "name": "Engaged",
+      "text": "February 1, 2025: I got engaged. Best achievement unlocked.",
+      "display": "pedestal"
+    },
+    {
+      "type": "photo",
+      "x": 36,
+      "y": 1,
+      "w": 3,
+      "h": 2,
+      "src": "engagement.jpg",
+      "frame": "gold",
+      "sharp": true,
+      "caption": "Engaged - February 1, 2025",
+      "date": "Feb 1, 2025"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "_note": "The lobby: one big double door per subject, left to right in this order, then the Holy Grail visitors book at the far end. Fields: id (also the deep link /game/#id), title + subtitle (prompt + room banner), sign (short name on the hanging sign, max ~12 chars), style (door look: iron | workshop | academy | home | gold | wood | office | steel), room (file in data/rooms/ without .json), aliases (old deep links that should still work), blurb (text for generated rooms). See game/README.md.",
+  "title": "Tommy's Hall",
+  "doors": [
+    {
+      "id": "gym",
+      "title": "The Gym",
+      "subtitle": "PRs, meet day, dinners & programs",
+      "sign": "GYM",
+      "style": "iron",
+      "room": "gym",
+      "aliases": [
+        "gym-prs",
+        "first-meet"
+      ]
+    },
+    {
+      "id": "workshop",
+      "title": "The Workshop",
+      "subtitle": "Data science projects",
+      "sign": "PROJECTS",
+      "style": "workshop",
+      "room": "workshop",
+      "aliases": [
+        "projects"
+      ]
+    },
+    {
+      "id": "study-work",
+      "title": "Study & Work",
+      "subtitle": "Lecture hall, office & the Pi",
+      "sign": "STUDY & WORK",
+      "style": "academy",
+      "room": "study-work",
+      "aliases": [
+        "2022-studies",
+        "graduation",
+        "intility",
+        "pi-site"
+      ]
+    },
+    {
+      "id": "personal",
+      "title": "Home",
+      "subtitle": "Kitchen, living room, about me & the max cape",
+      "sign": "HOME",
+      "style": "home",
+      "room": "personal",
+      "aliases": [
+        "home",
+        "about",
+        "runescape",
+        "max-cape",
+        "osrs"
+      ]
+    }
+  ]
+}

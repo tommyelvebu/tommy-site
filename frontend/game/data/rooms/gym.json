@@ -1,0 +1,245 @@
+{
+  "_note": "The gym: one big room, four zones (TV lounge with two worn leather couches, meet day, fuel station with the dinner board, program vault with the treasure chest). Swap videos/photos and text freely. Map legend + all prop fields: game/README.md",
+  "title": "The Gym",
+  "subtitle": "Chalk is a lifestyle",
+  "theme": "gym",
+  "zones": [
+    {
+      "name": "TV lounge",
+      "x": 1,
+      "w": 14
+    },
+    {
+      "name": "Meet day",
+      "x": 15,
+      "w": 12
+    },
+    {
+      "name": "Fuel station",
+      "x": 27,
+      "w": 8,
+      "theme": "study",
+      "colors": {
+        "wall": [
+          "#3a5a6a",
+          "#40667a",
+          "#5a7d8a"
+        ]
+      }
+    },
+    {
+      "name": "Program vault",
+      "x": 35,
+      "w": 8,
+      "theme": "storage"
+    }
+  ],
+  "map": [
+    "############################################",
+    "#WWWWWWWWWkWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW#",
+    "#WfWWfWWWWWWpWWWfWWWWWWWWfWWwWWWWsWWtWfWWtW#",
+    "#WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW#",
+    "#...........PQ.............U......F.......K#",
+    "#..~~~~~~~~..........................~~~~.K#",
+    "#..~~~~~~~~.......~~~~~~.............~~~~..#",
+    "#..~~~~~~~~.......~~~~~~.....TTT.....~~~~..#",
+    "#..~~~~~~~~....|..~~~~~~...|.ccc...|.......#",
+    "#..........oo..|..........K|.......|.......#",
+    "#..............|o.........K|P......|I....I.#",
+    "########DD##################################"
+  ],
+  "props": [
+    {
+      "type": "sign",
+      "x": 2,
+      "y": 4,
+      "name": "Gym rules",
+      "text": "1. Chalk is a lifestyle. 2. Re-rack your weights. 3. The TV plays my PRs - up/down flips the channel. 4. Dinners are on the board in the corner, programs are in the chest at the back."
+    },
+    {
+      "type": "tv",
+      "x": 6,
+      "y": 4,
+      "label": "Watch: PR videos",
+      "channels": [
+        {
+          "src": "/videos/benchpress.mp4",
+          "title": "Bench press - 180 kg",
+          "caption": "Bench PR (placeholder date)"
+        },
+        {
+          "src": "/videos/squat.mp4",
+          "title": "Squat - 242.5 kg",
+          "caption": "Squat PR (placeholder date)"
+        },
+        {
+          "src": "/videos/deadlift.mp4",
+          "title": "Deadlift - 280.5 kg",
+          "caption": "Deadlift PR (placeholder date)"
+        }
+      ]
+    },
+    {
+      "type": "couch",
+      "x": 3,
+      "y": 7,
+      "facing": "up",
+      "w": 3,
+      "name": "Old leather couch",
+      "text": "Old leather couches, an essential in every powerlifting gym."
+    },
+    {
+      "type": "couch",
+      "x": 8,
+      "y": 7,
+      "facing": "up",
+      "name": "Old leather couch",
+      "text": "Old leather couches, an essential in every powerlifting gym.",
+      "w": 3,
+      "wear": 2
+    },
+    {
+      "type": "trophy",
+      "x": 10,
+      "y": 4,
+      "name": "Total: 703 kg",
+      "text": "Total: 703 kg. Bench 180 + squat 242.5 + deadlift 280.5. (Placeholder - update when the numbers go up.)"
+    },
+    {
+      "type": "sign",
+      "x": 16,
+      "y": 4,
+      "name": "Meet info",
+      "text": "Placeholder: first powerlifting meet, April 2023. Add the meet name, weight class and results here. The TV has the attempts - up/down flips the channel."
+    },
+    {
+      "type": "photo",
+      "x": 17,
+      "y": 1,
+      "w": 2,
+      "h": 2,
+      "src": "",
+      "caption": "Weigh-in (placeholder)",
+      "date": "Apr 2023"
+    },
+    {
+      "type": "tv",
+      "x": 20,
+      "y": 4,
+      "label": "Watch: meet day",
+      "channels": [
+        {
+          "src": "/videos/squat.mp4",
+          "title": "Meet squat - 3rd attempt",
+          "caption": "Placeholder: swap with your meet footage"
+        },
+        {
+          "src": "/videos/benchpress.mp4",
+          "title": "Meet bench - 3rd attempt",
+          "caption": "Placeholder: swap with your meet footage"
+        },
+        {
+          "src": "/videos/deadlift.mp4",
+          "title": "Meet deadlift - 3rd attempt",
+          "caption": "Placeholder: swap with your meet footage"
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "x": 23,
+      "y": 1,
+      "w": 2,
+      "h": 2,
+      "src": "",
+      "caption": "On the platform (placeholder)",
+      "date": "Apr 2023"
+    },
+    {
+      "type": "scroll",
+      "x": 21,
+      "y": 7,
+      "tier": "medium",
+      "title": "Meet results",
+      "subtitle": "National champion x2",
+      "pages": [
+        "OCTOBER 2018\nNational champion\n\nBodyweight: 82.21 kg\n\nSquat: 187.5 kg\nBench: 125 kg\nDeadlift: 240 kg\n\nTotal: 552.5 kg",
+        "APRIL 2019\nNational champion\n\nBodyweight: 102.73 kg\n\nSquat: 225 kg\nBench: 150 kg\nDeadlift: 280.5 kg\n\nTotal: 655.5 kg"
+      ]
+    },
+    {
+      "type": "menuboard",
+      "x": 29,
+      "y": 1,
+      "w": 4,
+      "name": "Dinner tracker 2026",
+      "fallback": [
+        {
+          "dish": "Taco Friday (sample)",
+          "count": 14
+        },
+        {
+          "dish": "Chicken & rice (sample)",
+          "count": 11
+        },
+        {
+          "dish": "Big One Pizza (sample)",
+          "count": 8
+        },
+        {
+          "dish": "Salmon + potatoes (sample)",
+          "count": 6
+        },
+        {
+          "dish": "Pasta bolognese (sample)",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "type": "sign",
+      "x": 31,
+      "y": 10,
+      "name": "Fuel station",
+      "text": "Every dinner I eat in 2026 gets a tally mark on the board - live from a Google Sheet. Gains are made in the kitchen. (Recipes coming soon.)"
+    },
+    {
+      "type": "sign",
+      "x": 36,
+      "y": 4,
+      "name": "Program vault",
+      "text": "Free min/max strength programs, locked in the chest. Make a copy, log your workouts, do as many reps as you like for 1-3 sets, and add a little weight every session (progressive overload)."
+    },
+    {
+      "type": "chest",
+      "x": 38,
+      "y": 6,
+      "name": "The Program Vault",
+      "intro": "Free workout programs based around strength gain. Pick one, make a copy and log your workouts.",
+      "programs": [
+        {
+          "title": "Powerlifting Program",
+          "summary": "Min/max powerlifting program which minimizes the time spent in the gym, while still maximizing gains in the squat, bench and deadlift.",
+          "pages": [
+            "How to run it: do as many reps as you like for 1-3 sets, and add a little weight every session (progressive overload). Make a copy of the spreadsheet and log every workout."
+          ],
+          "link": {
+            "href": "https://docs.google.com/spreadsheets/d/1RXE0pnWxlzlGjYtmGQXvxhqbX_OeDYY3F7yqJuCosH8/edit?gid=1754260834#gid=1754260834",
+            "label": "Google Sheet"
+          }
+        },
+        {
+          "title": "General Program",
+          "summary": "My current min/max program with focus on getting stronger at weighted dips and pullups, with good quality exercises for the entire body.",
+          "pages": [
+            "How to run it: do as many reps as you like for 1-3 sets, and add a little weight every session (progressive overload). Make a copy of the spreadsheet and log every workout."
+          ],
+          "link": {
+            "href": "https://docs.google.com/spreadsheets/d/15z9gwXGdQPUtLY-UPJNIvnpA3wXnCmj_9bpGn4yEfsg/edit?gid=2024993867#gid=2024993867",
+            "label": "Google Sheet"
+          }
+        }
+      ]
+    }
+  ]
+}

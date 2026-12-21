@@ -1,0 +1,53 @@
+{
+  "_note": "The workshop: the four project boards from data/projects.json hang on the back wall (\"project\": id). Walk up to a board, press E for the board view and the retro notebook computer. Map legend + all prop fields: game/README.md",
+  "title": "The Workshop",
+  "subtitle": "Data science projects",
+  "theme": "workshop",
+  "map": [
+    "##############################",
+    "#WWWWWWWWWWWWWWWkWWWWWWWWWWWW#",
+    "#sWWWWbbbWWWpwWWWpWWWbbbWWWWs#",
+    "#WWWWWWWWWWWWWWWWWWWWWWWWWWWW#",
+    "#B..........................P#",
+    "#............................#",
+    "#..........~~~~~~~~..........#",
+    "#..TTTT.L..~~~~~~~~....TTT.L.#",
+    "#..c.c.....~~~~~~~~.....c....#",
+    "#K..........................K#",
+    "#K........o..........P......K#",
+    "##############DD##############"
+  ],
+  "props": [
+    {
+      "type": "board",
+      "x": 3,
+      "y": 1,
+      "project": "kmeans"
+    },
+    {
+      "type": "board",
+      "x": 9,
+      "y": 1,
+      "project": "ucb"
+    },
+    {
+      "type": "board",
+      "x": 18,
+      "y": 1,
+      "project": "nnfs"
+    },
+    {
+      "type": "board",
+      "x": 24,
+      "y": 1,
+      "project": "gas"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 10,
+      "name": "Workshop",
+      "text": "Every board is a project. Walk up to one and press E to read it - then open the notebook on the old computer. Left/right browses the boards."
+    }
+  ]
+}

@@ -1,13 +1,14 @@
-import os
 import json
-import sqlite3
+import os
 import re
+import sqlite3
 from contextlib import asynccontextmanager
-from datetime import datetime, timezone
+from datetime import UTC, datetime
+
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
+from pydantic import BaseModel
 
 DB_PATH = os.environ.get("GUESTBOOK_DB_PATH", "/app/db/guestbook.db")
 
@@ -45,7 +46,7 @@ app = FastAPI(lifespan=lifespan)
 
 class GuestbookEntry(BaseModel):
     name: str
-    email: str
+    email: str = ""  # optional: the in-game visitors book no longer asks for one
     message: str
 
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets.readonly"]
@@ -88,7 +89,7 @@ def post_guestbook(entry: GuestbookEntry):
 
     if not name or len(name) > 100:
         raise HTTPException(status_code=422, detail="Name is required (max 100 chars)")
-    if not re.match(r"^[^@\s]+@[^@\s]+\.[^@\s]+$", email):
+    if email and not re.match(r"^[^@\s]+@[^@\s]+\.[^@\s]+$", email):
         raise HTTPException(status_code=422, detail="Invalid email address")
     if not message:
         raise HTTPException(status_code=422, detail="Message is required")
@@ -99,7 +100,7 @@ def post_guestbook(entry: GuestbookEntry):
     conn = get_db()
     conn.execute(
         "INSERT INTO guestbook (name, email, message, created_at) VALUES (?, ?, ?, ?)",
-        (name, email, message, datetime.now(timezone.utc).strftime("%Y-%m-%d"))
+        (name, email, message, datetime.now(UTC).strftime("%Y-%m-%d"))
     )
     conn.commit()
     conn.close()

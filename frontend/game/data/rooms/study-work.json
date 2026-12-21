@@ -1,0 +1,216 @@
+{
+  "_note": "Study & Work: lecture hall (2022 start + graduation), the office (Intility) and the self-hosted Raspberry Pi corner. All text is placeholder - edit freely. Photos go in /game/media/study-work/. Map legend + all prop fields: game/README.md",
+  "title": "Study & Work",
+  "subtitle": "Lectures, the office & the Pi",
+  "theme": "lecture",
+  "zones": [
+    {
+      "name": "Lecture hall",
+      "x": 1,
+      "w": 17
+    },
+    {
+      "name": "The office",
+      "x": 18,
+      "w": 14,
+      "theme": "office"
+    },
+    {
+      "name": "Server corner",
+      "x": 32,
+      "w": 14,
+      "theme": "server"
+    }
+  ],
+  "map": [
+    "###############################################",
+    "#WWWWWWWWWWWWWWWWWWWWWWkWWWWWWWWWWWWkWWWWWWWWW#",
+    "#fWWWWWWWWWWWWWWWfWWwWWWWWWwWWpWWWWWWWWWfWWWWW#",
+    "#WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW#",
+    "#.......~~.........P..........P..SS.........SS#",
+    "#.......~~..................................SS#",
+    "#..TTTT.~~.TTTT...............................#",
+    "#..cccc.~~.cccc...|......|......|....~~~~~....#",
+    "#.................|.~~~~.|......|....~~~~~....#",
+    "#.............TT..|.~~~~........|....~~~~~....#",
+    "#P...............L|.............|K............#",
+    "#########DD####################################"
+  ],
+  "props": [
+    {
+      "type": "bookshelf",
+      "x": 2,
+      "y": 4,
+      "name": "Bookshelf",
+      "text": "An Introduction to Statistical Learning, a well-thumbed pandas cheat sheet and three calculus books that still smell new."
+    },
+    {
+      "type": "diploma",
+      "x": 3,
+      "y": 1,
+      "w": 2,
+      "h": 2,
+      "heading": "University",
+      "text": "This is to certify that",
+      "name": "Tommy Elvebu",
+      "title": "has been awarded the degree of Bachelor of Science in Data Science",
+      "date": "June 2026",
+      "caption": "Bachelor of Science in Data Science",
+      "details": [
+        "Grade average: 4.2 / 5",
+        "180 ECTS credits (study points)"
+      ]
+    },
+    {
+      "type": "photo",
+      "x": 5,
+      "y": 1,
+      "w": 2,
+      "h": 2,
+      "src": "",
+      "caption": "Graduation day",
+      "date": "Jun 2026",
+      "frame": "gold"
+    },
+    {
+      "type": "photo",
+      "x": 14,
+      "y": 1,
+      "w": 2,
+      "h": 2,
+      "src": "/img/lofoten_monk.jpeg",
+      "caption": "Lofoten",
+      "date": "Summer 2022"
+    },
+    {
+      "type": "progressboard",
+      "x": 7,
+      "y": 1,
+      "w": 6,
+      "name": "Boot.dev",
+      "level": 63,
+      "status": "Arcanist",
+      "path": {
+        "name": "Back-end developer path",
+        "done": 11,
+        "total": 25
+      },
+      "courses": [],
+      "link": {
+        "href": "https://www.boot.dev/u/sylteboks",
+        "label": "boot.dev"
+      }
+    },
+    {
+      "type": "photo",
+      "x": 13,
+      "y": 6,
+      "src": "",
+      "caption": "First day on campus",
+      "date": "Aug 2022",
+      "mount": "table"
+    },
+    {
+      "type": "photo",
+      "x": 2,
+      "y": 9,
+      "src": "",
+      "caption": "Late night study group",
+      "date": "Oct 2022"
+    },
+    {
+      "type": "photo",
+      "x": 6,
+      "y": 9,
+      "src": "",
+      "caption": "Exam season survival kit",
+      "date": "Dec 2022"
+    },
+    {
+      "type": "photo",
+      "x": 14,
+      "y": 9,
+      "src": "",
+      "caption": "Thesis hand-in, 03:12 am",
+      "date": "May 2026"
+    },
+    {
+      "type": "plaque",
+      "x": 21,
+      "y": 2,
+      "name": "Intility",
+      "text": "Placeholder: software developer & data analytics at Intility since June 2024. Add what you work on here."
+    },
+    {
+      "type": "workstation",
+      "x": 20,
+      "y": 6,
+      "name": "My desk"
+    },
+    {
+      "type": "officechair",
+      "x": 23,
+      "y": 7,
+      "turn": "right",
+      "name": "Office chair",
+      "text": "Black office chair, pushed back. It misses him. (Placeholder)"
+    },
+    {
+      "type": "desk",
+      "x": 26,
+      "y": 5,
+      "name": "Hot desk",
+      "text": "This is my favorite thing to do when coworkers don't close their laptops.",
+      "screen": "burrito"
+    },
+    {
+      "type": "photo",
+      "x": 25,
+      "y": 1,
+      "w": 2,
+      "h": 2,
+      "src": "",
+      "caption": "The team (placeholder)",
+      "date": "2024",
+      "frame": "white"
+    },
+    {
+      "type": "scroll",
+      "x": 29,
+      "y": 8,
+      "tier": "hard",
+      "title": "Clue scroll (hard)",
+      "subtitle": "Jun 2024",
+      "pages": [
+        "June 2024. The adventurer lands a job at Intility, working with software development and data analytics.",
+        "I build apps my team uses in their day-to-day work to make it more efficient. I automate repetitive tasks, do data analytics and make dashboards. My favorite project so far is automating toner ordering for customers, because it was a task I had when I started working at Intility."
+      ]
+    },
+    {
+      "type": "sign",
+      "x": 35,
+      "y": 4,
+      "name": "How this site is hosted",
+      "text": "This website is self-hosted on a Raspberry Pi running nginx and Docker, with a FastAPI backend for the guest book and the dinner tracker. Built as a DevOps project - and a place to post whatever I want. :)"
+    },
+    {
+      "type": "pi",
+      "x": 39,
+      "y": 6,
+      "name": "The Raspberry Pi",
+      "text": "Placeholder: this little board serves the page you are looking at right now. nginx in front, Docker containers behind, deployed by webhook. Blinking green = someone (you!) is visiting."
+    },
+    {
+      "type": "scroll",
+      "x": 42,
+      "y": 8,
+      "tier": "elite",
+      "title": "Clue scroll (elite)",
+      "subtitle": "Mar 2025",
+      "pages": [
+        "March 2025. The adventurer tames a Raspberry Pi: nginx + Docker + FastAPI, deployed by webhook.",
+        "\"Where packets meet the pie, the final clue lies: 200 OK.\" Placeholder - tell the real DevOps story here."
+      ]
+    }
+  ]
+}

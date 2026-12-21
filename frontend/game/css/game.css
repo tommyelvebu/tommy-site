@@ -1,0 +1,222 @@
+/* game.css - page chrome around the canvas. Pixel feel via monospace + hard borders. */
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0d0a12;
+  color: #f0e6c8;
+  font-family: "Courier New", Courier, monospace;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#stage { position: relative; line-height: 0; --px: 3px; } /* --px: CSS px per game pixel (set by computer.js) */
+#game {
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+/* hi-res layer on top of the game canvas: crisp photos / video when "sharp": true */
+#hires {
+  position: absolute;
+  left: 0; top: 0;
+  pointer-events: none;
+}
+/* <video> elements for in-world TVs: decoded off-screen, drawn into the canvas */
+#tv-media {
+  position: fixed;
+  left: 0; top: 0;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+#tv-media video { width: 1px; height: 1px; }
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---- HUD */
+#hud {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 8px 10px;
+  pointer-events: none;
+  font-size: 13px;
+}
+#hint {
+  background: rgba(13, 10, 18, 0.75);
+  border: 2px solid #f0b429;
+  padding: 4px 8px;
+  transition: opacity 1.5s ease 2s;
+}
+#hint.faded { opacity: 0; }
+#sound-btn {
+  pointer-events: auto;
+  margin-left: auto;
+  font: inherit;
+  font-size: 12px;
+  color: #f0e6c8;
+  background: rgba(13, 10, 18, 0.75);
+  border: 2px solid #f0b429;
+  padding: 3px 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#sound-btn[aria-pressed="false"] { color: #9a8a7a; border-color: #5b5670; }
+#sound-btn:hover, #sound-btn:focus-visible { outline: 2px solid #fff2b0; outline-offset: 1px; }
+
+/* ---- Pokemon-style text box prompt */
+#prompt {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  max-width: calc(100% - 24px);
+  background: #fbf7ec;
+  color: #1a1018;
+  border: 4px double #1a1018;
+  box-shadow: 0 0 0 3px #fbf7ec;
+  padding: 8px 14px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* ---- retro computer (computer.js): notebook iframe placed over the pixel monitor's window */
+.pc-frame {
+  position: absolute;
+  left: 0; top: 0; width: 0; height: 0;
+  background: #fff;
+  line-height: normal;
+  touch-action: auto;
+  transition: opacity 0.15s steps(3);
+}
+.pc-frame iframe { display: block; width: 100%; height: 100%; border: 0; background: #fff; }
+.pc-frame.loading { opacity: 0; pointer-events: none; }
+/* full screen: the window fills the page, with a pixel frame */
+.pc-frame.max {
+  position: fixed;
+  left: 12px !important; top: 12px !important;
+  width: calc(100vw - 24px) !important; height: calc(100vh - 24px) !important;
+  border: 4px solid #1a1018;
+  box-shadow: 0 0 0 4px #c0c0c0, 0 0 0 100vmax rgba(13, 10, 18, 0.7);
+  z-index: 5;
+}
+.pc-restore {
+  position: absolute;
+  top: 6px; right: 22px;
+  font: bold 13px "Courier New", Courier, monospace;
+  color: #1a1018;
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #fff #404040 #404040 #fff;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+.pc-restore:focus-visible { outline: 2px solid #f0b429; }
+/* CRT glass on top of the screen: scanlines + vignette, never eats clicks */
+.pc-crt {
+  position: absolute;
+  pointer-events: none;
+  border-radius: calc(var(--px) * 2);
+  /* one thin dark line per two game pixels: visible, but the notebook stays readable */
+  background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0) calc(var(--px) * 1.5), rgba(0, 0, 0, 0.07) calc(var(--px) * 1.5), rgba(0, 0, 0, 0.07) calc(var(--px) * 2));
+  box-shadow: inset 0 0 calc(var(--px) * 12) rgba(0, 0, 0, 0.45), inset 0 0 calc(var(--px) * 3) rgba(120, 200, 255, 0.1);
+  z-index: 1;
+}
+
+/* ---- text fields typed into the canvas (textfield.js): a real <input> sits invisibly over the
+   field the game draws, so keyboards / IME / paste / the mobile keyboard all just work.
+   16px font stops iOS from zooming in when it gets focus. */
+.canvas-field {
+  position: absolute;
+  left: -9999px; top: 0; width: 10px; height: 10px;
+  margin: 0; padding: 0 4px;
+  border: 0; outline: 0;
+  background: transparent;
+  color: transparent;
+  caret-color: transparent;
+  font-size: 16px;
+  opacity: 0.01;
+  z-index: 3;
+  touch-action: manipulation;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.canvas-field::selection { background: transparent; }
+
+/* ---- touch controls */
+#touch-controls { display: none; }
+#touch-controls.visible {
+  display: flex;
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 16px max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-bottom));
+  pointer-events: none;
+}
+#touch-controls button {
+  pointer-events: auto;
+  font: inherit;
+  font-size: 18px;
+  color: #f0e6c8;
+  background: rgba(35, 27, 43, 0.75);
+  border: 3px solid #f0b429;
+  touch-action: none;
+}
+#touch-controls button.pressed { background: #f0b429; color: #1a1018; }
+.dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 52px);
+  grid-template-rows: repeat(3, 52px);
+}
+.dpad .up { grid-area: 1 / 2; }
+.dpad .left { grid-area: 2 / 1; }
+.dpad .right { grid-area: 2 / 3; }
+.dpad .down { grid-area: 3 / 2; }
+#touch-controls .actions { display: flex; align-items: flex-end; gap: 12px; }
+#touch-controls .action {
+  width: 68px; height: 68px;
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+/* lift the prompt above the d-pad on touch devices */
+body:has(#touch-controls.visible) #prompt { bottom: 190px; }
+
+/* ---- fallbacks */
+#load-error, #noscript {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  background: #0d0a12;
+}
+#load-error a, #noscript a { color: #f0b429; }
