@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Tommy's Hall - Tommy Elvebu</title>
+  <meta name="description" content="Walk through Tommy Elvebu's achievements and projects as a pixel-art character.">
+  <meta property="og:title" content="Tommy's Hall - Tommy Elvebu">
+  <meta property="og:description" content="A pixel-art hallway of projects and achievements.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/game/css/game.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="320" height="176" aria-label="Pixel-art hallway game. Walk with arrow keys or WASD, interact with E, open doors to walk into rooms."></canvas>
+    <canvas id="hires" aria-hidden="true"></canvas>
+  </div>
+
+  <div id="hud">
+    <div id="hint">Arrows / WASD: move &middot; Shift: run &middot; Space: jump &middot; E: interact / enter doors / examine boards &middot; Esc: back &middot; M: sound</div>
+    <button id="sound-btn" type="button" aria-pressed="true">Sound: on (M)</button>
+  </div>
+
+  <div id="prompt" role="status" hidden></div>
+  <div id="sr-status" class="sr-only" aria-live="polite"></div>
+
+  <div id="touch-controls" aria-hidden="true">
+    <div class="dpad">
+      <button type="button" class="up" data-dir="up" tabindex="-1">&#9650;</button>
+      <button type="button" class="left" data-dir="left" tabindex="-1">&#9664;</button>
+      <button type="button" class="right" data-dir="right" tabindex="-1">&#9654;</button>
+      <button type="button" class="down" data-dir="down" tabindex="-1">&#9660;</button>
+    </div>
+    <div class="actions">
+      <button type="button" class="action" data-jump tabindex="-1">B</button>
+      <button type="button" class="action" data-action="interact" tabindex="-1">A</button>
+    </div>
+  </div>
+
+  <div id="load-error" hidden>
+    <p>The hallway failed to load: <code></code></p>
+  </div>
+
+  <noscript>
+    <div id="noscript">
+      <p>This page is a small JavaScript game and needs JavaScript enabled.</p>
+    </div>
+  </noscript>
+
+  <script type="module" src="/game/js/main.js"></script>
+</body>
+</html>

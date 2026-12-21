@@ -1,0 +1,71 @@
+{
+  "_note": "Projects shown as boards on the hallway walls (see game/README.md). style: whiteboard | greenboard | corkboard. doodle: scatter | tree | network | curve | bars. label: max ~10 chars (A-Z 0-9 - . ! ? ' : / &). tags: short strings shown as sticky notes.",
+  "projects": [
+    {
+      "id": "kmeans",
+      "title": "K-Means vs Hierarchical Clustering",
+      "label": "K-MEANS",
+      "style": "whiteboard",
+      "doodle": "scatter",
+      "tags": ["Python", "scikit-learn", "K-means", "Hierarchical", "EDA"],
+      "description": "Exploratory analysis comparing K-means and hierarchical clustering on the Wine dataset. Highlights trade-offs between speed, initialization sensitivity, and determinism.",
+      "github": "https://github.com/tommyelvebu/kmeans-vs-hierarchical-clustering",
+      "notebooks": [
+        { "label": "Analysis", "src": "/projects/kmeans-vs-hierarchical/notebook.html" }
+      ]
+    },
+    {
+      "id": "ucb",
+      "title": "User Call Behaviour Analysis",
+      "label": "CALLS",
+      "style": "corkboard",
+      "doodle": "tree",
+      "tags": ["Python", "pandas", "Random Forest", "K-means", "Fraud signals"],
+      "description": "Analysis of ~25,000 phone calls to classify unlabeled contacts and identify suspicious calling patterns using Random Forest and K-Means clustering.",
+      "github": "https://github.com/tommyelvebu/User_Call_Behaviour",
+      "notebooks": [
+        { "label": "1. Data Cleaning", "src": "/projects/user-call-behaviour/01_data_cleaning.html" },
+        { "label": "2. Data Exploration", "src": "/projects/user-call-behaviour/02_data_exploration.html" },
+        { "label": "3. Feature Engineering", "src": "/projects/user-call-behaviour/03_feature_engineering.html" },
+        { "label": "4. Supervised Learning", "src": "/projects/user-call-behaviour/04_supervised_learning.html" },
+        { "label": "5. Clustering", "src": "/projects/user-call-behaviour/05_clustering.html" },
+        { "label": "6. Business Insights", "src": "/projects/user-call-behaviour/06_business_insights.html" }
+      ]
+    },
+    {
+      "id": "nnfs",
+      "title": "Neural Network From Scratch",
+      "label": "NN.NUMPY",
+      "style": "whiteboard",
+      "doodle": "network",
+      "tags": ["Python", "NumPy", "Backprop", "From scratch", "vs sklearn"],
+      "description": "Feed-forward neural net for binary classification in numpy. Forward pass, cross-entropy loss, and backpropagation by hand, benchmarked against sklearn on make_moons.",
+      "github": "https://github.com/tommyelvebu/neural-network-from-scratch",
+      "notebooks": [
+        { "label": "1. Setup", "src": "/projects/neural-network-from-scratch/notebook.html#The-dataset" },
+        { "label": "2. Forward Pass", "src": "/projects/neural-network-from-scratch/notebook.html#Forward-pass" },
+        { "label": "3. Backward Pass", "src": "/projects/neural-network-from-scratch/notebook.html#Backward-pass" },
+        { "label": "4. Training & vs sklearn", "src": "/projects/neural-network-from-scratch/notebook.html#Training-loop" }
+      ]
+    },
+    {
+      "id": "gas",
+      "title": "Gas Welfare Analysis",
+      "label": "GAS & NOK",
+      "style": "greenboard",
+      "doodle": "curve",
+      "tags": ["Python", "Economics", "Welfare", "Secant method", "Energy"],
+      "description": "Welfare analysis of Norway's gas economy after the 2022 Ukraine supply shock. Partial-equilibrium European gas model, solved with a hand-rolled secant method.",
+      "github": "https://github.com/tommyelvebu/gas-welfare-norway",
+      "notebooks": [
+        { "label": "1. Research Question", "src": "/projects/gas-welfare-analysis/notebook.html#Research-Question" },
+        { "label": "2. Background", "src": "/projects/gas-welfare-analysis/notebook.html#2.-Background:-Norway-as-Europe's-Gas-Supplier" },
+        { "label": "3. Market Model", "src": "/projects/gas-welfare-analysis/notebook.html#3.-Partial-Equilibrium-European-Gas-Market-Model" },
+        { "label": "4. Consumer Welfare", "src": "/projects/gas-welfare-analysis/notebook.html#4.-Consumer-Welfare:-Compensating-Variation" },
+        { "label": "5. Petroleum Tax", "src": "/projects/gas-welfare-analysis/notebook.html#5.-Petroleum-Tax-as-a-Resource-Rent-Tax" },
+        { "label": "6. Sensitivity", "src": "/projects/gas-welfare-analysis/notebook.html#6.-Welfare-Aggregation-and-Sensitivity-Analysis" },
+        { "label": "7. Conclusion", "src": "/projects/gas-welfare-analysis/notebook.html#7.-Conclusion" }
+      ]
+    }
+  ]
+}

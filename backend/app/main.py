@@ -45,7 +45,7 @@ app = FastAPI(lifespan=lifespan)
 
 class GuestbookEntry(BaseModel):
     name: str
-    email: str
+    email: str = ""  # optional: the in-game visitors book no longer asks for one
     message: str
 
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets.readonly"]
@@ -88,7 +88,7 @@ def post_guestbook(entry: GuestbookEntry):
 
     if not name or len(name) > 100:
         raise HTTPException(status_code=422, detail="Name is required (max 100 chars)")
-    if not re.match(r"^[^@\s]+@[^@\s]+\.[^@\s]+$", email):
+    if email and not re.match(r"^[^@\s]+@[^@\s]+\.[^@\s]+$", email):
         raise HTTPException(status_code=422, detail="Invalid email address")
     if not message:
         raise HTTPException(status_code=422, detail="Message is required")
